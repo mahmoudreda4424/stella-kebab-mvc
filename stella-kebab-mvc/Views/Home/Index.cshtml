@@ -1,0 +1,43 @@
+﻿@{
+    ViewData["Title"] = "الرئيسية";
+}
+
+<div class="text-center">
+    <!-- Banner -->
+    <div class="bg-dark text-white p-5 rounded-3 mb-4" style="background: url('/images/banner.jpg') center/cover no-repeat;">
+        <h1 class="fw-bold display-4">🍢 مرحباً بك في Stella Kebab</h1>
+        <p class="lead">أشهى المشويات وساندويتشات الكباب في قلب روما</p>
+        <a class="btn btn-warning btn-lg" asp-controller="Menu" asp-action="Index">عرض القائمة</a>
+    </div>
+
+    <!-- Featured Menu -->
+    <div class="row">
+        <div class="col-md-4 mb-3">
+            <div class="card shadow-sm">
+                <img src="/images/kebab.jpg" class="card-img-top" alt="Kebab">
+                <div class="card-body">
+                    <h5 class="card-title">كباب مشوي</h5>
+                    <p class="card-text">لحم طازج متبل بتوابل سرية ومشوي على الفحم</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-3">
+            <div class="card shadow-sm">
+                <img src="/images/piadina.jpg" class="card-img-top" alt="Piadina">
+                <div class="card-body">
+                    <h5 class="card-title">بيادينا لذيذة</h5>
+                    <p class="card-text">خبز طري محشو بأشهى المكونات الطازجة</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-3">
+            <div class="card shadow-sm">
+                <img src="/images/salad.jpg" class="card-img-top" alt="Salad">
+                <div class="card-body">
+                    <h5 class="card-title">سلطات طازجة</h5>
+                    <p class="card-text">خضروات طازجة وصوصات منزلية الصنع</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
